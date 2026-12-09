@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">SOSIntervention</string>
+    <string name="app_name">SOS Intervention</string>
+    <string name="desc_icone">Icône de la spécialité</string>
+    <string name="filtre_dispo">Afficher uniquement les disponibles</string>
+    <string name="btn_appeler">Appeler</string>
+    <string name="btn_localiser">Localiser</string>
+    <string name="btn_devis">Demander un devis</string>
 </resources>
